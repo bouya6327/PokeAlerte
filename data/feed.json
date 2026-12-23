@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T21:35:40Z",
+ "updated": "2026-12-23T01:43:41Z",
  "releases": [
   {
    "name": "Decks Combat 30 ans Mentali-ex / Noctali-ex",
    "date": "2026-10-30",
-   "days": -53
+   "days": -54
   },
   {
    "name": "Premium Métamorph, Ultra-Premium Journée/Soirée, Figurines Mew & Mewtwo",
    "date": "2026-11-06",
-   "days": -46
+   "days": -47
   }
  ],
  "news": [
@@ -38,9 +38,9 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "UPC 30 ans Pokémon : sortie, prix, contenu et vente Fnac - Cardzia",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnUTFoeHEwNi1YeHNkMTAxS0t4NXM4SDhlMl8wd09GVjhoNllGNTA3Sm5XY2E5Qi1HWXZibVYtYWhpeG5KQ3YyNVl2aUJhRlhrdks0bG8zMGZPalN3QUM1c0p2ek03VzhEWGc?oc=5",
-   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "title": "Jeu de cartes Pokémon : Calendrier des sorties 2026 et 2027 du JCC Pokémon - Margxt",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CX0RyVmZ3SlZsRXpYdlZsanl1UEVOSWVrczJSZVVxU3htY1A1ckhIWURzR0c0SWlWRzl4dGNqdDNPNWNQUTNTaUhCcENKYjZXYUM0dklzMXNCZWtsNzhmdjQ4a01IcWZxOEE?oc=5",
+   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -50,15 +50,9 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Jeu de cartes Pokémon : Calendrier des sorties 2026 et 2027 du JCC Pokémon - Margxt",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CX0RyVmZ3SlZsRXpYdlZsanl1UEVOSWVrczJSZVVxU3htY1A1ckhIWURzR0c0SWlWRzl4dGNqdDNPNWNQUTNTaUhCcENKYjZXYUM0dklzMXNCZWtsNzhmdjQ4a01IcWZxOEE?oc=5",
-   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
-   "source": "Google Actualités – Pokémon 30 ans"
-  },
-  {
-   "title": "JCC Pokémon : produits 30ᵉ Anniversaire - Pokemon.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjRDQ4SUN6Q083TTBCVFp4SWg3QjlSUkpuZHMzT25QTTVZbnQydzZjckF5cGwyN09RdlBXa09OS1NFdWNfTjlRV045V25GNUxHMlRhTWJST3FzRWFJcWpDR1ZZSzhuQ0xwWGZVb3c1TXZhNDZZX2w0M3pBSWJPYk0?oc=5",
-   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "title": "UPC 30 ans Pokémon : sortie, prix, contenu et vente Fnac - Cardzia",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnUTFoeHEwNi1YeHNkMTAxS0t4NXM4SDhlMl8wd09GVjhoNllGNTA3Sm5XY2E5Qi1HWXZibVYtYWhpeG5KQ3YyNVl2aUJhRlhrdks0bG8zMGZPalN3QUM1c0p2ek03VzhEWGc?oc=5",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -68,15 +62,21 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
+   "title": "JCC Pokémon : produits 30ᵉ Anniversaire - Pokemon.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjRDQ4SUN6Q083TTBCVFp4SWg3QjlSUkpuZHMzT25QTTVZbnQydzZjckF5cGwyN09RdlBXa09OS1NFdWNfTjlRV045V25GNUxHMlRhTWJST3FzRWFJcWpDR1ZZSzhuQ0xwWGZVb3c1TXZhNDZZX2w0M3pBSWJPYk0?oc=5",
+   "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "source": "Google Actualités – Pokémon 30 ans"
+  },
+  {
    "title": "Prix, cartes rares et rupture de stock... tout savoir sur la nouvelle vague de l'extension 30 ans du TCG Pokémon - Journal du Geek",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlpfVkNmQ01JMzQwSDFFcFF0bHZ0SjAxWXp5aGIxajI0MzBDRXFxejFzRE9xZmoyZUVabHAzb0NBZ01pQmJZMWxFY3BtaE83MkwxazlyT21GNFpJUzRzOERGQkYtcVh0M0xTcUdPanJCMVFXa3RnREFpMmFWMnVOTWcwSFNwdWoyQWcyMG5PSmk0MklBWWpvaW53QndDbzJmVVZwbmF1NHFmR2dPVG5Id2xwNER5WGctaGtJR1hjSW0?oc=5",
    "date": "Fri, 02 Oct 2026 07:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Pokémon 30 ans : zéro vente en rayon Fnac demain, retrait 1 h et Eaux Florissantes chez E.Leclerc - Toutes les Box",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXd1N2k4aFh2NmhMaGdWR09lRzlKWml6TkROWEtPRU42TExXd1ZpZ3pwUHFYRnBMQWZRV2NmbzBOdFJUbU8yT2RFbGlzMTlITUwyaWNoSjVJWlZXT2RzVmVrQ0M4cFNCVzdEUGo1TndZRjlldlVITG54VFl5eUEzakR1clhrMW9TNlRwRTJNXzBtYm9saUFBT1dEX0pXQUUyekE?oc=5",
-   "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+   "title": "Pokémon 30 ans : booster à 19,99 € chez Carrefour, faux espoir Fnac et les 2 UPC dès ce 11 décembre - Toutes les Box",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0VYRHRGVEpPU3dHdldfYlMwUl9VUlBpaE01NFp1S2tkcFhidTdmNHlqaGViRjVZS0VsMFo5QndOdVpGMXZYSmNJQ0NOZHB5UDZFbjlDM1l4T25jWmpMNFdIMlBTZzl5cl9OdFRab0hNdHFud3YzczRwWkp3TEtLbWRBMm8wZw?oc=5",
+   "date": "Fri, 11 Dec 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -98,9 +98,9 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Pokémon 30 ans : des coffrets UPC signalés en Fnac avant le 9 décembre, ce qui arrive chez E.Leclerc - Toutes les Box",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGZuam0wTUhSTkxPN3ZVUEhkV0xjem9ORUwtVG9VZTI1bUVCWmx0bmkyLVBCaXhQR0VJT0pJcDllTVF0bjcyNkM1N0pHcl9RODJwWkpjbXV2aUF0TXdmdS00akZYcDRNOU4xb3JVZjgzX29VUWdNbDl3WElyMHlrelNkQ1k2dGhlZUFFSWhOLW4yYzdWUWc?oc=5",
-   "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+   "title": "Pokémon 30 ans : zéro vente en rayon Fnac demain, retrait 1 h et Eaux Florissantes chez E.Leclerc - Toutes les Box",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXd1N2k4aFh2NmhMaGdWR09lRzlKWml6TkROWEtPRU42TExXd1ZpZ3pwUHFYRnBMQWZRV2NmbzBOdFJUbU8yT2RFbGlzMTlITUwyaWNoSjVJWlZXT2RzVmVrQ0M4cFNCVzdEUGo1TndZRjlldlVITG54VFl5eUEzakR1clhrMW9TNlRwRTJNXzBtYm9saUFBT1dEX0pXQUUyekE?oc=5",
+   "date": "Tue, 08 Dec 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -110,15 +110,15 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Pokémon 151 : paniers bloqués à la Fnac, E.Leclerc et King Jouet relancent la chasse dès 99,99 - Toutes les Box",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDJ0S2czRWZuYVQ3VzF6X0MzVVIzdklrZVdFY0dSeTdEZm94OFN2TnVpWHlyNzVZNEh5U283T3JLUFRVMVNtV2k4Q3RVOXVwWHpzU0psTEttNzBtUWFLbzBIYXFlM1I0SXB0eFd2LU1VVmlXWXV0MlFQcGo1NjBBTDZiTWl1Z2tGY0xmeTFfZGdGY1QwVHBwQmdB?oc=5",
-   "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+   "title": "Pokémon 30 ans : des coffrets UPC signalés en Fnac avant le 9 décembre, ce qui arrive chez E.Leclerc - Toutes les Box",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGZuam0wTUhSTkxPN3ZVUEhkV0xjem9ORUwtVG9VZTI1bUVCWmx0bmkyLVBCaXhQR0VJT0pJcDllTVF0bjcyNkM1N0pHcl9RODJwWkpjbXV2aUF0TXdmdS00akZYcDRNOU4xb3JVZjgzX29VUWdNbDl3WElyMHlrelNkQ1k2dGhlZUFFSWhOLW4yYzdWUWc?oc=5",
+   "date": "Fri, 04 Dec 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Pokémon 30 ans : booster à 19,99 € chez Carrefour, faux espoir Fnac et les 2 UPC dès ce 11 décembre - Toutes les Box",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0VYRHRGVEpPU3dHdldfYlMwUl9VUlBpaE01NFp1S2tkcFhidTdmNHlqaGViRjVZS0VsMFo5QndOdVpGMXZYSmNJQ0NOZHB5UDZFbjlDM1l4T25jWmpMNFdIMlBTZzl5cl9OdFRab0hNdHFud3YzczRwWkp3TEtLbWRBMm8wZw?oc=5",
-   "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+   "title": "Pokémon 151 : paniers bloqués à la Fnac, E.Leclerc et King Jouet relancent la chasse dès 99,99 - Toutes les Box",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDJ0S2czRWZuYVQ3VzF6X0MzVVIzdklrZVdFY0dSeTdEZm94OFN2TnVpWHlyNzVZNEh5U283T3JLUFRVMVNtV2k4Q3RVOXVwWHpzU0psTEttNzBtUWFLbzBIYXFlM1I0SXB0eFd2LU1VVmlXWXV0MlFQcGo1NjBBTDZiTWl1Z2tGY0xmeTFfZGdGY1QwVHBwQmdB?oc=5",
+   "date": "Thu, 10 Dec 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -134,6 +134,12 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
+   "title": "RÉCIT. « On faisait l’appel toutes les deux heures » : ils ont campé toute la nuit devant un magasin pour des coffrets de cartes Pokémon - Ouest-France",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaURhSVBGV0JVTHJWVjdJR3hjdl90VjNtMjRDamFiUldDWmwzR3V3SThEdjBPMnY3QndzQmRzMk9GSlBlTzk3M2F1dko4NnZjSUtKRUllX1ZpOWNBbUVvNWJlWkR6UWtkM1VVV3RtSDlhcU1WTFNjMmdTMlZhVjNfelBET2JCTEhUU1c0SkxBSnBIU0xlWTdpcTdHSk9rcVMtTkVnWTBYMXFRbFJfTHpWT3FsUDlTMmlYR3NkOWVHTlAxWFNMT3htZnlxbnFUR3V1a0pXMjVBTmNIVFotMzFoMG9GeVZNbnBRZHhPMjJodmF3UE5uYmNTYkJaSjh6QjlpUDhOYVBPTFhWZTduMjVMSmU5SzlSLWRjMzk5WlhfVVJBQmdMMVJFSWRTc3BCd2ZGNGw2eFpQOXhMbVZPZkpER2ZsTm5RUQ?oc=5",
+   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "source": "Google Actualités – Pokémon 30 ans"
+  },
+  {
    "title": "Collection Classique 30 ans Pokémon : 30 cartes dorées - Cardzia",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGxYU0NLTU84T1BwRlF1UndRaEhUdXA3RXg4SFd4RVBrb0J6eFJFNE1nX0tEUHg2ZTNYVDEzeWJMYTN3bDBoeldmUUtRYWg1VUhBOUV1Q0xCOGttbGt0R09JYnNfQW1jY25rcmJYVTR6U016dDZkLWEwWnpnQ3VLdFMwWQ?oc=5",
    "date": "Mon, 09 Nov 2026 08:00:00 GMT",
@@ -143,12 +149,6 @@
    "title": "Pokémon 30 ans : la Fnac vend ses coffrets collector par tirage au sort - Toutes les Box",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1FiMTF5YWZaLU9FMGtTTzlFdTVMd0xIbElmN3llek5NcVhjalhFQ3FZbVNBblhGWHU3TmNNOXl4cWlKcF9TbnpqVlRWaW5IOHNxeUI1VFNEQVNlNWNTcTVHZHYzZWtXeGc4c3hMWmlWTHFoeXNTd2lJQTZWT3dvamJVcHlNeEpwa0RlZU9HcEYzZTQ?oc=5",
    "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-   "source": "Google Actualités – Pokémon 30 ans"
-  },
-  {
-   "title": "RÉCIT. « On faisait l’appel toutes les deux heures » : ils ont campé toute la nuit devant un magasin pour des coffrets de cartes Pokémon - Ouest-France",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaURhSVBGV0JVTHJWVjdJR3hjdl90VjNtMjRDamFiUldDWmwzR3V3SThEdjBPMnY3QndzQmRzMk9GSlBlTzk3M2F1dko4NnZjSUtKRUllX1ZpOWNBbUVvNWJlWkR6UWtkM1VVV3RtSDlhcU1WTFNjMmdTMlZhVjNfelBET2JCTEhUU1c0SkxBSnBIU0xlWTdpcTdHSk9rcVMtTkVnWTBYMXFRbFJfTHpWT3FsUDlTMmlYR3NkOWVHTlAxWFNMT3htZnlxbnFUR3V1a0pXMjVBTmNIVFotMzFoMG9GeVZNbnBRZHhPMjJodmF3UE5uYmNTYkJaSjh6QjlpUDhOYVBPTFhWZTduMjVMSmU5SzlSLWRjMzk5WlhfVVJBQmdMMVJFSWRTc3BCd2ZGNGw2eFpQOXhMbVZPZkpER2ZsTm5RUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 08:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -170,9 +170,9 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Préparez‑vous pour l’extension 30ᵉ Anniversaire du JCC Pokémon - Pokemon.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDd5ZDE3N0RwVkNiX2Z1SGFodk56Y29QNUk3THBhQUk5YWlJenRSQURNSVBVUzJweU5Nb3dwMmo0ZldvUDExQU1SbFFuSjVQcFNwZ2xSc3ctanZaVndyWEJCZ3pRVXBsb0pqWHBDdm40WXBjSHpiU2lXblNzeEF1dDJIZ2FJNHMwQUd4WnJuVVpCbDF4NTY3MWFOdkQzX1k?oc=5",
-   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+   "title": "Coffret Dresseur d’Élite 30 ans Pokémon : contenu et prix - Cardzia",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YbDlBNnl5TTYxZlgyRm5NM09rVUNOWXBjdGI2Zlp2T3R0blUyQ3ZrYXdDMkZxeFEyb2N1UUZYdkgxangtTGdZX0JfTDVkaElpZkNPVEh2TTZKek5VTWRSNC1NVEZpTktUNUFZT05maUV1WEFSY2w5Z0FB?oc=5",
+   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
@@ -182,9 +182,9 @@
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
-   "title": "Coffret Dresseur d’Élite 30 ans Pokémon : contenu et prix - Cardzia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YbDlBNnl5TTYxZlgyRm5NM09rVUNOWXBjdGI2Zlp2T3R0blUyQ3ZrYXdDMkZxeFEyb2N1UUZYdkgxangtTGdZX0JfTDVkaElpZkNPVEh2TTZKek5VTWRSNC1NVEZpTktUNUFZT05maUV1WEFSY2w5Z0FB?oc=5",
-   "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+   "title": "Préparez‑vous pour l’extension 30ᵉ Anniversaire du JCC Pokémon - Pokemon.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDd5ZDE3N0RwVkNiX2Z1SGFodk56Y29QNUk3THBhQUk5YWlJenRSQURNSVBVUzJweU5Nb3dwMmo0ZldvUDExQU1SbFFuSjVQcFNwZ2xSc3ctanZaVndyWEJCZ3pRVXBsb0pqWHBDdm40WXBjSHpiU2lXblNzeEF1dDJIZ2FJNHMwQUd4WnJuVVpCbDF4NTY3MWFOdkQzX1k?oc=5",
+   "date": "Mon, 01 Jun 2026 07:00:00 GMT",
    "source": "Google Actualités – Pokémon 30 ans"
   },
   {
